@@ -1,0 +1,3 @@
+Gabriel = 10
+Joao = 09
+Guilherme = 10

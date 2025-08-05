@@ -1,0 +1,8 @@
+nome= str("SOMAGGIO")
+idade=int(16)
+altura=float(1,72)
+estudante=bool(True)
+print(f"nome:{nome}")
+print(f"idade:{idade}")
+print(f"altura:{altura}")
+print(f"estudante:{estudante}")
